@@ -11,7 +11,7 @@ redirect_from:
   This is the homepage. Left sidebar can be edited in the author column of config.yml
 -->
 
-I'm a Computational Neuroscientist and completed my Master's from the University of Nottingham in 2026. I will be starting a Postbac IRTA Fellowship at the NINDS, NIH in January.
+I'm a Computational Neuroscientist with a Master's degree from the University of Nottingham. I will be starting a Postbac IRTA Fellowship at the NINDS, NIH in 2027.
 
 ### Research Interests
 - Epilepsy, seizure propagation
