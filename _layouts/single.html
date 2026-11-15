@@ -26,6 +26,8 @@ layout: default
     <div class="page__inner-wrap">
       {% if page.collection == "projects" %}
         <p class="project__back"><a href="{{ '/projects/' | relative_url }}"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to projects</a></p>
+      {% elsif page.collection == "publications" %}
+        <p class="project__back"><a href="{{ '/publications/' | relative_url }}"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to publications</a></p>
       {% endif %}
       {% unless page.header.overlay_color or page.header.overlay_image %}
         <header>

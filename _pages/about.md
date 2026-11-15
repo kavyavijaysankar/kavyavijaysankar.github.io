@@ -8,20 +8,16 @@ redirect_from:
 ---
 
 <!--
-  This is your homepage. The left sidebar (name, photo, bio, social links) is NOT set here —  it comes from the `author:` block in _config.yml.
+  This is the homepage. Left sidebar can be edited in the author column of config.yml
 -->
 
-I'm a Computational Neuroscientist from the University of Nottingham. I'm currently seeking entry-level research roles.
-
-### Open to Work
-I am primarily looking for roles in the **United States**. I have work authorization and will **not** need future sponsorship. I am also open to working in the UK (I have work authorization currently but will require sponsorship after 2 years), and India (I have work authorization).
+I'm a Computational Neuroscientist and completed my Master's from the University of Nottingham in 2026. I will be starting a Postbac IRTA Fellowship at the NINDS, NIH in January.
 
 ### Research Interests
 - Epilepsy, seizure propagation
-- IED detection, localisation, propagation & impact on cognition
+- IED detection, localisation, propagation
 - Biomarker Detection
 - Brain Network Dynamics
-- Other neurological diseases and disorders, e.g. Alzheimer's disease and dementia, Parkinson's disease, sleep disorders, and disorders of consciousness
 
 ### Methods
 - EEG analysis & signal processing

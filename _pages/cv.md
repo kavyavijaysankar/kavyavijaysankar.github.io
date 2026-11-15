@@ -60,7 +60,7 @@ Skills
 * Filtering, re-referencing, and montage handling (FIR/IIR, band-pass, notch, common average, bipolar)
 * Artefact removal and bad-channel interpolation (ICA, regression, spherical spline interpolation)
 * Spectral and time-frequency analysis (FFT, Morlet and continuous wavelet transforms)
-* Source localisation (eLORETA)
+<!-- * Source localisation (eLORETA) -->
 * Spatial feature extraction 
 * EEG Biomarker Detection
 * Functional data analysis

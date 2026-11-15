@@ -26,7 +26,7 @@ author:
   avatar           : "pfp.jpeg"
   name             : "Kavya Vijaysankar"
   pronouns         : # example: "she/her"
-  bio              : "Computational Neuroscientist"
+  bio              : "Computational Neuroscientist" # <br> Postbac Fellow at NINDS, NIH"
   location         : "Nottingham, UK" # example: "Boston, MA"
   employer         : # example: "Red Brick University"
   uri              : # URL

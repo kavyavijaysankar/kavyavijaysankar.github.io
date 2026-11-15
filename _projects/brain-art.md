@@ -5,7 +5,7 @@ excerpt: "Turning brain data into creative visuals"
 collection: projects
 
 # Tags: as many as you like. The Projects page shows the first 3, then "+N".
-tags: ["EEG Source localization", "MRI Analysis", "FSL", "FreeSurfer", "eLoreta"]
+tags: ["EEG Source localization", "MRI Analysis", "FSL", "FreeSurfer"]
 
 # Link buttons at the top of the project page. Leave any blank to hide it.
 github: ""
@@ -30,6 +30,6 @@ I had worked with EEG data before getting my own EEG, but never with MRI data. S
 
 ![Sagittal midline of my brain](/images/brain%20art%20sagittal%20midline.png){: width="500"}
 
-The visual is a midline sagittal representation of my brain, where the outline of the brain is formed from the waves of my EEG. The MRI provides the anatomical dimensions and proportions, so the resulting shape corresponds to the actual structure of my brain. Source localisation was also used to map EEG activity to different regions of the brain, so where possible, each part of the outline is drawn from EEG waves originating from that corresponding region.
+The visual is a midline sagittal representation of my brain, where the outline of the brain is formed from the waves of my EEG. The MRI provides the anatomical dimensions and proportions, so the resulting shape corresponds to the actual structure of my brain. I mapped my EEG activity to different regions of the brain, so where possible, each part of the outline is drawn from EEG waves originating from that corresponding region.
 
 This project is ongoing, I aim to soon have the code available in a GitHub repository so others can try making the same visual with their MRIs and EEGs. As and when I get other types of scans, I’ll be experimenting with them too.
