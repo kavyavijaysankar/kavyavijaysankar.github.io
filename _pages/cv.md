@@ -119,22 +119,32 @@ Relevant Coursework
 ======
 <details class="collapsible" markdown="1">
 <summary><strong>Biomedical Modelling</strong></summary>
+**University of Nottingham** <br>
 Applied mathematical modelling to biological and medical systems, with a strong focus on dynamical systems, including linear and nonlinear dynamics, stability analysis, bifurcation analysis, and phase-space analysis. Covered ODEs, PDEs, data-driven model fitting, and individual-based models, with applications to cell signalling, tissue dynamics, spatial patterning, and cancer growth.
 </details>
 
 <details class="collapsible" markdown=1>
 <summary><strong>Machine Learning</strong></summary>
+**University of Nottingham** <br>
 Built a strong mathematical foundation in machine learning, covering supervised, unsupervised, and reinforcement learning, with a focus on regression, classification, density estimation, and generative models.
 </details>
 
 <details class="collapsible" markdown=1>
 <summary><strong>Computer Vision</strong></summary>
+**University of Nottingham** <br>
 Focused on deep learning approaches for image understanding, including object detection, image segmentation, pose estimation, 3D reconstruction, and motion analysis. Also covered classical image processing and feature-based methods.
 </details>
 
 <details class="collapsible" markdown=1>
 <summary><strong>Neural Computation</strong></summary>
+**University of Nottingham** <br>
 Studied mathematical and computational models of neurons and neural networks, including biophysical and reduced neuron models, attractor networks, synaptic plasticity, and neural coding. Covered spike-train analysis, population coding, stimulus reconstruction, mutual information, and neural encoding and decoding methods.
+</details>
+
+<details class="collapsible" markdown=1>
+<summary><strong>Non-credit</strong></summary>
+* [Differential Calculus - Coursera Specialization](/files/Coursera-Differentiation-Certificate.pdf){:target="_blank" rel="noopener"}
+* [Functions & Advanced Functions - Virtual High School (Canada)](/files/Final-Reports-VHS.pdf){:target="_blank" rel="noopener"}
 </details>
 
 Volunteering
