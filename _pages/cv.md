@@ -145,7 +145,7 @@ Volunteering
 * Visiting Teacher at Ekalavya School, 2023
   * Taught basic computer applications to students from economically disadvantaged backgrounds at Ekalavya School.
 
-* Ashadeep Old Age Home, 2023
+* Ashadeep Senior Care Facility, 2023
   * Conducted wellness sessions for senior citizens - yoga, meditation, and relaxation exercises to support physical and mental well-being.
 
 * Treda Rehabilitation Centre, 2023
