@@ -12,8 +12,8 @@ redirect_from:
 Education
 ======
 * **MSc Computational Neuroscience**, University of Nottingham, 2026
-  * **Grade**: Borderline Distinction
-  * **Dissertation** - IED Detection in EEG using Functional Data Analysis (Received Distinction)
+  * **Grade**: Merit 
+  * **Dissertation** (Received Distinction) - IED Detection in EEG using Functional Data Analysis
 * **BSc Psychology (Honors)**, Christ University, 2025
   * **Grade**: First-class
 
