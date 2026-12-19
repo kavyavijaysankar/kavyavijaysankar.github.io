@@ -19,7 +19,6 @@ Education
 
 Work experience
 ======
-<!-- * Postbac IRTA Fellow - NINDS, NIH (January 2027 - Present) -->
 * **Research Intern** - Rogue42 (Summer 2025)
   * Designed and implemented a study evaluating how cognitive function influences procrastination in young adults. 
   * Classified procrastination patterns based on work and behavioral data.
